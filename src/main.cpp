@@ -137,7 +137,7 @@ void udpDataCallback(String data, String remoteIp, String localIp)
     // 检查JSON解析是否成功
     if (JSON.typeof(jsonData) == "undefined")
     {
-      Serial.println("JSON解析失败，忽略此消息");
+      Serial.println("JSON解析失败,忽略此消息");
       return;
     }
 
